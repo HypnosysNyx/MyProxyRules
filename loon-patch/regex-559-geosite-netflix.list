@@ -1,0 +1,8 @@
+AND,((DOMAIN-KEYWORD,apiproxy-device-prod-nlb-),(DOMAIN-SUFFIX,amazonaws.com),(DOMAIN-WILDCARD,apiproxy-device-prod-nlb-?*.amazonaws.com))
+AND,((DOMAIN-KEYWORD,apiproxy-device-prod-nlb-),(DOMAIN-SUFFIX,amazonaws.com),(DOMAIN-WILDCARD,*.apiproxy-device-prod-nlb-?*.amazonaws.com))
+AND,((DOMAIN-KEYWORD,apiproxy-website-nlb-prod-),(DOMAIN-SUFFIX,amazonaws.com),(DOMAIN-WILDCARD,apiproxy-website-nlb-prod-?*.amazonaws.com))
+AND,((DOMAIN-KEYWORD,apiproxy-website-nlb-prod-),(DOMAIN-SUFFIX,amazonaws.com),(DOMAIN-WILDCARD,*.apiproxy-website-nlb-prod-?*.amazonaws.com))
+AND,((DOMAIN-KEYWORD,dualstack.apiproxy-),(DOMAIN-SUFFIX,amazonaws.com),(DOMAIN-WILDCARD,dualstack.apiproxy-?*.amazonaws.com))
+AND,((DOMAIN-KEYWORD,dualstack.apiproxy-),(DOMAIN-SUFFIX,amazonaws.com),(DOMAIN-WILDCARD,*.dualstack.apiproxy-?*.amazonaws.com))
+AND,((DOMAIN-KEYWORD,dualstack.ichnaea-web-),(DOMAIN-SUFFIX,amazonaws.com),(DOMAIN-WILDCARD,dualstack.ichnaea-web-?*.amazonaws.com))
+AND,((DOMAIN-KEYWORD,dualstack.ichnaea-web-),(DOMAIN-SUFFIX,amazonaws.com),(DOMAIN-WILDCARD,*.dualstack.ichnaea-web-?*.amazonaws.com))

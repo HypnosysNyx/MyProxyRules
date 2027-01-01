@@ -1,0 +1,9 @@
+#!name=预览QX一键导入资源
+#!desc=在 Safari 打开 Quantumult X 一键导入链接，预览分流和重写资源。
+#!author=chengkongyiban (Loon port)
+
+[Script]
+http-request ^https:\/\/quantumult\.app\/x\/open-app\/add-resource\?remote-resource= script-path=https://raw.githubusercontent.com/HypnosysNyx/MyProxyRules/main/loon-plugins/qx-resource-preview.js, timeout=15, tag=预览QX一键导入资源
+
+[MITM]
+hostname = quantumult.app
